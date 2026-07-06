@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>re-tale | Rent. Read. Repeat. — Your Book Rental Destination</title>
+  <meta name="description" content="re-tale is your ultimate book rental platform. Rent bestsellers, new arrivals, fiction, non-fiction & more. Rent. Read. Repeat." />
+  <link rel="icon" type="image/jpg" href="/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar" id="announcement-bar">
+    <div class="announcement-content">
+      <span>🎉 FLAT 20% OFF on your first rental! Use code <strong>RETALE20</strong> — <a href="#">Rent Now</a></span>
+      <span>📚 Free delivery on orders above ₹299 — <a href="#">Shop Now</a></span>
+      <span>🔄 Easy returns within 15 days — <a href="#">Learn More</a></span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="header-top">
+      <div class="container">
+        <div class="header-top-left">
+          <a href="#" id="help-link"><i class="fas fa-headset"></i> Help & Support</a>
+          <a href="#" id="track-order"><i class="fas fa-truck"></i> Track Order</a>
+        </div>
+        <div class="header-top-right">
+          <a href="#" id="sell-link"><i class="fas fa-store"></i> Sell on re-tale</a>
+          <a href="#" id="download-app"><i class="fas fa-mobile-alt"></i> Download App</a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="header-main">
+      <div class="container">
+        <a href="#" class="logo" id="logo">
+          <img src="/images/logo.jpg" alt="re-tale logo" class="logo-img" />
+        </a>
+        
+        <div class="search-bar" id="search-bar">
+          <div class="search-category">
+            <select id="search-category-select">
+              <option value="all">All</option>
+              <option value="fiction">Fiction</option>
+              <option value="nonfiction">Non-Fiction</option>
+              <option value="kids">Kids</option>
+              <option value="academic">Academic</option>
+            </select>
+          </div>
+          <input type="text" placeholder="Search books, authors, genres..." id="search-input" />
+          <button class="search-btn" id="search-btn"><i class="fas fa-search"></i></button>
+        </div>
+        
+        <div class="header-actions">
+          <a href="#" class="header-action" id="login-btn">
+            <i class="fas fa-user"></i>
+            <div class="action-text">
+              <span class="action-label">Hello, Sign In</span>
+              <span class="action-title">Account</span>
+            </div>
+          </a>
+          <a href="#" class="header-action" id="wishlist-btn">
+            <i class="fas fa-heart"></i>
+            <span class="badge">0</span>
+            <div class="action-text">
+              <span class="action-label">Your</span>
+              <span class="action-title">Wishlist</span>
+            </div>
+          </a>
+          <a href="#" class="header-action" id="cart-btn">
+            <i class="fas fa-shopping-bag"></i>
+            <span class="badge">0</span>
+            <div class="action-text">
+              <span class="action-label">Your</span>
+              <span class="action-title">Cart</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="main-nav" id="main-nav">
+      <div class="container">
+        <ul class="nav-list">
+          <li class="nav-item has-dropdown" id="nav-books">
+            <a href="#"><i class="fas fa-book-open"></i> Books</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Bestsellers</h4>
+                <ul>
+                  <li><a href="#">RT Bestsellers</a></li>
+                  <li><a href="#">International Bestsellers</a></li>
+                  <li><a href="#">Min 40% Off</a></li>
+                  <li><a href="#">Editor's Choice</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Shop by Age</h4>
+                <ul>
+                  <li><a href="#">0-2 years</a></li>
+                  <li><a href="#">3-5 years</a></li>
+                  <li><a href="#">6-8 years</a></li>
+                  <li><a href="#">9-12 years</a></li>
+                  <li><a href="#">Teen & Young Adults</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>We Recommend</h4>
+                <ul>
+                  <li><a href="#">Award Winners</a></li>
+                  <li><a href="#">Best of 2025</a></li>
+                  <li><a href="#">Summer Reads</a></li>
+                  <li><a href="#">Monthly Picks</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Browse</h4>
+                <ul>
+                  <li><a href="#">New Releases</a></li>
+                  <li><a href="#">Box Sets</a></li>
+                  <li><a href="#">Special Editions</a></li>
+                  <li><a href="#">Sprayed Edges</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown" id="nav-fiction">
+            <a href="#">Fiction</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Popular</h4>
+                <ul>
+                  <li><a href="#">Contemporary Fiction</a></li>
+                  <li><a href="#">Thriller / Suspense</a></li>
+                  <li><a href="#">Crime & Mystery</a></li>
+                  <li><a href="#">Romance</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Classics</h4>
+                <ul>
+                  <li><a href="#">Classic Fiction</a></li>
+                  <li><a href="#">Historical Fiction</a></li>
+                  <li><a href="#">Fantasy</a></li>
+                  <li><a href="#">Sci-Fi</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item has-dropdown" id="nav-nonfiction">
+            <a href="#">Non-Fiction</a>
+            <div class="mega-dropdown">
+              <div class="mega-col">
+                <h4>Popular</h4>
+                <ul>
+                  <li><a href="#">Self-Help</a></li>
+                  <li><a href="#">Business & Finance</a></li>
+                  <li><a href="#">History</a></li>
+                  <li><a href="#">Biography</a></li>
+                </ul>
+              </div>
+              <div class="mega-col">
+                <h4>Explore</h4>
+                <ul>
+                  <li><a href="#">Psychology</a></li>
+                  <li><a href="#">Science</a></li>
+                  <li><a href="#">Health & Wellness</a></li>
+                  <li><a href="#">Travel</a></li>
+                </ul>
+              </div>
+            </div>
+          </li>
+          <li class="nav-item" id="nav-teens"><a href="#">Teens & YA</a></li>
+          <li class="nav-item" id="nav-kids"><a href="#">Kids</a></li>
+          <li class="nav-item" id="nav-academic"><a href="#">Academic</a></li>
+          <li class="nav-item" id="nav-manga"><a href="#">Manga</a></li>
+          <li class="nav-item highlight" id="nav-deals"><a href="#"><i class="fas fa-bolt"></i> Today's Deal</a></li>
+          <li class="nav-item" id="nav-authors"><a href="#">Featured Authors</a></li>
+          <li class="nav-item" id="nav-awards"><a href="#">Award Winners</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Menu Button -->
+  <button class="mobile-menu-btn" id="mobile-menu-btn">
+    <i class="fas fa-bars"></i>
+  </button>
+
+  <!-- Hero Banner Carousel -->
+  <section class="hero-carousel" id="hero-carousel">
+    <div class="carousel-track" id="carousel-track">
+      <div class="carousel-slide active" data-slide="0">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-tag">✨ New This Week</span>
+            <h1>Rent Your Next<br/><span class="gradient-text">Favourite Book</span></h1>
+            <p>Explore thousands of titles across all genres. Rent at a fraction of the cost, read at your own pace, and return when done.</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn btn-primary" id="hero-explore-btn">Explore Collection</a>
+              <a href="#" class="btn btn-outline" id="hero-how-btn">How It Works</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="floating-book book-1"><img src="/images/book1.jpg" alt="Ugly Love" /></div>
+            <div class="floating-book book-2"><img src="/images/book4.jpg" alt="The Love Hypothesis" /></div>
+            <div class="floating-book book-3"><img src="/images/book2.jpg" alt="Indian Stock Market" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-slide" data-slide="1">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-tag">🔥 Trending Now</span>
+            <h1>Bestsellers at<br/><span class="gradient-text">Unbeatable Prices</span></h1>
+            <p>Get up to 50% off on rental prices for top-rated bestsellers. Limited time offer!</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn btn-primary">Shop Bestsellers</a>
+              <a href="#" class="btn btn-outline">View All Deals</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="floating-book book-1"><img src="/images/book2.jpg" alt="Book" /></div>
+            <div class="floating-book book-2"><img src="/images/book1.jpg" alt="Book" /></div>
+            <div class="floating-book book-3"><img src="/images/book3.jpg" alt="Book" /></div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-slide" data-slide="2">
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-tag">📖 Summer Special</span>
+            <h1>Summer Reading<br/><span class="gradient-text">Collection 2025</span></h1>
+            <p>Curated picks for the perfect summer reading. From light romance to gripping thrillers.</p>
+            <div class="hero-buttons">
+              <a href="#" class="btn btn-primary">Browse Collection</a>
+              <a href="#" class="btn btn-outline">Get Recommendations</a>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="floating-book book-1"><img src="/images/book4.jpg" alt="Book" /></div>
+            <div class="floating-book book-2"><img src="/images/book3.jpg" alt="Book" /></div>
+            <div class="floating-book book-3"><img src="/images/book1.jpg" alt="Book" /></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="carousel-controls">
+      <button class="carousel-btn prev" id="carousel-prev"><i class="fas fa-chevron-left"></i></button>
+      <div class="carousel-dots" id="carousel-dots">
+        <span class="dot active" data-slide="0"></span>
+        <span class="dot" data-slide="1"></span>
+        <span class="dot" data-slide="2"></span>
+      </div>
+      <button class="carousel-btn next" id="carousel-next"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </section>
+
+  <!-- Quick Category Chips -->
+  <section class="quick-categories" id="quick-categories">
+    <div class="container">
+      <div class="category-chips">
+        <a href="#" class="chip" id="chip-bestseller"><i class="fas fa-star"></i> Best Seller</a>
+        <a href="#" class="chip" id="chip-awards"><i class="fas fa-award"></i> Award Winners</a>
+        <a href="#" class="chip" id="chip-boxsets"><i class="fas fa-box"></i> Box Sets</a>
+        <a href="#" class="chip" id="chip-intl"><i class="fas fa-globe"></i> International Best Seller</a>
+        <a href="#" class="chip" id="chip-new"><i class="fas fa-sparkles"></i> New Arrivals</a>
+        <a href="#" class="chip" id="chip-fiction"><i class="fas fa-book"></i> Fiction Books</a>
+        <a href="#" class="chip" id="chip-children"><i class="fas fa-child"></i> Children Books</a>
+        <a href="#" class="chip" id="chip-manga"><i class="fas fa-masks-theater"></i> Manga</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Now Trending Section -->
+  <section class="book-section" id="now-trending">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">🔥 Hot</span>
+          <h2>Now Trending</h2>
+        </div>
+        <a href="#" class="see-all" id="trending-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="trending-carousel">
+        <button class="scroll-btn scroll-left" data-target="trending-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="trending-track">
+          <!-- Books will be injected by JS -->
+        </div>
+        <button class="scroll-btn scroll-right" data-target="trending-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Seller Section -->
+  <section class="book-section alt-bg" id="best-seller">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">⭐ Popular</span>
+          <h2>Best Seller</h2>
+        </div>
+        <a href="#" class="see-all" id="bestseller-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="bestseller-carousel">
+        <button class="scroll-btn scroll-left" data-target="bestseller-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="bestseller-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="bestseller-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Promo Banner -->
+  <section class="promo-banner" id="promo-banner">
+    <div class="container">
+      <div class="promo-grid">
+        <div class="promo-card promo-primary" id="promo-card-1">
+          <div class="promo-content">
+            <span class="promo-tag">Limited Time</span>
+            <h3>Rent 3, Pay for 2</h3>
+            <p>Get your third book rental absolutely free this weekend!</p>
+            <a href="#" class="btn btn-primary btn-sm">Rent Now</a>
+          </div>
+          <div class="promo-visual">
+            <img src="/images/book1.jpg" alt="Promo" />
+          </div>
+        </div>
+        <div class="promo-card promo-secondary" id="promo-card-2">
+          <div class="promo-content">
+            <span class="promo-tag">New</span>
+            <h3>Student Special</h3>
+            <p>Extra 15% off for students with valid ID</p>
+            <a href="#" class="btn btn-outline btn-sm">Learn More</a>
+          </div>
+          <div class="promo-visual">
+            <img src="/images/book2.jpg" alt="Promo" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals Section -->
+  <section class="book-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">✨ Fresh</span>
+          <h2>New Arrivals</h2>
+        </div>
+        <a href="#" class="see-all" id="newarrivals-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="newarrivals-carousel">
+        <button class="scroll-btn scroll-left" data-target="newarrivals-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="newarrivals-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="newarrivals-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- International Bestseller Section -->
+  <section class="book-section alt-bg" id="international-bestseller">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">🌍 Global</span>
+          <h2>International Bestseller</h2>
+        </div>
+        <a href="#" class="see-all" id="intl-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="intl-carousel">
+        <button class="scroll-btn scroll-left" data-target="intl-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="intl-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="intl-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Award Winning Section -->
+  <section class="book-section" id="award-winning">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">🏆 Award</span>
+          <h2>Award Winning</h2>
+        </div>
+        <a href="#" class="see-all" id="award-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="award-carousel">
+        <button class="scroll-btn scroll-left" data-target="award-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="award-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="award-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header center">
+        <h2>How <span class="gradient-text">re-tale</span> Works</h2>
+        <p class="section-subtitle">Rent. Read. Repeat. It's that simple.</p>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card" id="step-1">
+          <div class="step-icon"><i class="fas fa-search"></i></div>
+          <div class="step-number">01</div>
+          <h3>Browse & Select</h3>
+          <p>Explore our vast collection and pick the books you want to read.</p>
+        </div>
+        <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+        <div class="step-card" id="step-2">
+          <div class="step-icon"><i class="fas fa-credit-card"></i></div>
+          <div class="step-number">02</div>
+          <h3>Rent & Pay</h3>
+          <p>Rent at a fraction of the original price. Easy and secure payment.</p>
+        </div>
+        <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+        <div class="step-card" id="step-3">
+          <div class="step-icon"><i class="fas fa-book-reader"></i></div>
+          <div class="step-number">03</div>
+          <h3>Read & Enjoy</h3>
+          <p>Books delivered to your doorstep. Take your time reading.</p>
+        </div>
+        <div class="step-connector"><i class="fas fa-arrow-right"></i></div>
+        <div class="step-card" id="step-4">
+          <div class="step-icon"><i class="fas fa-redo-alt"></i></div>
+          <div class="step-number">04</div>
+          <h3>Return & Repeat</h3>
+          <p>Return when done and rent your next adventure. Free pickup!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Discount Sections -->
+  <section class="book-section alt-bg" id="upto-50-off">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge sale-badge">🏷️ Sale</span>
+          <h2>Upto 50% Off</h2>
+        </div>
+        <a href="#" class="see-all" id="sale50-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="sale50-carousel">
+        <button class="scroll-btn scroll-left" data-target="sale50-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="sale50-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="sale50-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Box Sets Section -->
+  <section class="book-section" id="box-sets">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">📦 Sets</span>
+          <h2>Box Sets</h2>
+        </div>
+        <a href="#" class="see-all" id="boxsets-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="boxsets-carousel">
+        <button class="scroll-btn scroll-left" data-target="boxsets-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="boxsets-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="boxsets-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RT Top Books -->
+  <section class="book-section alt-bg" id="rt-top-books">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">📖 Curated</span>
+          <h2>RT Top Books</h2>
+        </div>
+        <a href="#" class="see-all" id="topbooks-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="book-carousel" id="topbooks-carousel">
+        <button class="scroll-btn scroll-left" data-target="topbooks-track"><i class="fas fa-chevron-left"></i></button>
+        <div class="book-track" id="topbooks-track">
+        </div>
+        <button class="scroll-btn scroll-right" data-target="topbooks-track"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog-section" id="blog-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-title-group">
+          <span class="section-badge">📝 Blog</span>
+          <h2>RT Reads — Our Blog</h2>
+        </div>
+        <a href="#" class="see-all" id="blog-see-all">See All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="blog-grid">
+        <article class="blog-card" id="blog-1">
+          <div class="blog-img">
+            <img src="/images/book1.jpg" alt="Blog post" />
+            <span class="blog-category">Reading Tips</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> June 5, 2025</span>
+            <h3>Why Renting Books is the Future of Reading</h3>
+            <p>Discover how book rentals are transforming the way India reads. Save money, reduce waste, and read more...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card" id="blog-2">
+          <div class="blog-img">
+            <img src="/images/book4.jpg" alt="Blog post" />
+            <span class="blog-category">Recommendations</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> May 28, 2025</span>
+            <h3>Top 10 Must-Read Romance Novels of 2025</h3>
+            <p>From heartwarming tales to intense love stories, here are our top picks for romance lovers this year...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+        <article class="blog-card" id="blog-3">
+          <div class="blog-img">
+            <img src="/images/book2.jpg" alt="Blog post" />
+            <span class="blog-category">Finance</span>
+          </div>
+          <div class="blog-body">
+            <span class="blog-date"><i class="far fa-calendar-alt"></i> May 20, 2025</span>
+            <h3>Best Books to Learn About the Stock Market</h3>
+            <p>Whether you're a beginner or an expert, these books will sharpen your investment knowledge...</p>
+            <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <div class="newsletter-text">
+          <h2>Stay in the <span class="gradient-text">Loop</span></h2>
+          <p>Get the latest arrivals, deals, and reading recommendations delivered to your inbox.</p>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <input type="email" placeholder="Enter your email address" id="newsletter-email" required />
+          <button type="submit" class="btn btn-primary" id="newsletter-submit">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="footer-logo">
+            <img src="/images/logo.jpg" alt="re-tale" class="footer-logo-img" />
+          </a>
+          <p class="footer-tagline">Rent. Read. Repeat.</p>
+          <p class="footer-desc">India's favourite book rental platform. Discover, rent, and enjoy books at a fraction of the cost.</p>
+          <div class="social-links">
+            <a href="#" id="social-fb"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" id="social-ig"><i class="fab fa-instagram"></i></a>
+            <a href="#" id="social-tw"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" id="social-yt"><i class="fab fa-youtube"></i></a>
+            <a href="#" id="social-li"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Policies</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Rental Agreement</a></li>
+            <li><a href="#">Copyright Policy</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Help</h4>
+          <ul>
+            <li><a href="#">Payment</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Download App</h4>
+          <div class="app-buttons">
+            <a href="#" class="app-btn" id="app-google">
+              <i class="fab fa-google-play"></i>
+              <span>Google Play</span>
+            </a>
+            <a href="#" class="app-btn" id="app-apple">
+              <i class="fab fa-apple"></i>
+              <span>App Store</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 re-tale. All rights reserved. Rent. Read. Repeat.</p>
+        <div class="payment-methods">
+          <span>We Accept:</span>
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-amex"></i>
+          <i class="fab fa-google-pay"></i>
+          <i class="fab fa-cc-paypal"></i>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
